@@ -1,0 +1,148 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { background-color:#CCC; background-image:url(images/noise.png); background-repeat:repeat;  margin:0px; font-family:"Trebuchet MS", Arial, Helvetica, sans-serif;
+}
+
+p, ul {margin:0px; -moz-padding-start: 0px; -webkit-padding-start: 0px; padding:0px;
+}
+
+img { border:0;
+}
+
+
+
+#holder {width:900px; background-color:#fff; border:1px solid #666;  margin:0 auto; 
+box-shadow: 0 1px 69px #000000; 
+}
+
+#header {width:900px; margin-top:6px; background-color:#0071ad; height:76px; text-align:left; 
+}
+#namebadge {margin-left:50px; position:relative; top:14px; width:279px; height:48px; border-radius: 11px; background:#d7d8d9; color:#404041; font-size:30px; line-height:45px; text-align:center;
+}
+
+#headertext {font-size:50px; color:#fff; position: relative; left:400px; top:-39px;
+}
+
+/*Navigation*/
+
+.demo_container { width:900px; margin:0 auto; }
+/* our menu styles */
+#sticky_navigation_wrapper { width:100%; height:40px;  }
+#sticky_navigation { width:100%; height:34px; background:#fff; -moz-box-shadow: 0 0 5px #999; -webkit-box-shadow: 0 0 5px #999; box-shadow: 0 0 5px #999; z-index: 9000; }
+#sticky_navigation ul { list-style:none; margin:0; padding:5px; }
+#sticky_navigation ul li { margin:0; padding:0; display:inline; }
+#sticky_navigation ul li a { display:block; float:left; margin:0 0 0 5px; padding:0 3px; height:30px; line-height:26px; font-size:13px;  color:#404041; text-decoration:none;transition: color 0.3s linear 0s; 
+}
+#sticky_navigation ul li a:hover, #sticky_navigation ul li a.selected { color:#00a626;  }
+
+#sticky_navigation #englishbutton {margin-left:12px; color:#fff; padding:0px 17px; height:20px; font-size:16px; line-height:18px; margin-top:2px;
+}
+
+#sticky_navigation #englishbutton a:hover {box-shadow: 0px 0px 15px 5px rgba(255, 255, 190, .75); 
+}
+
+.greenbutton { background:#00a626; border-radius:9px; 
+}
+.orangebutton {background:#ff8000; border-radius:9px;
+}
+
+.navpos {position:relative; top:-50px;
+}
+
+.basiclink{text-decoration: none; color:#333; 
+ }
+a:visited, a:link .basiclink{text-decoration: none; color:#333; 
+ }
+ 
+ a:hover.basiclink{color: #00a626;}
+
+/*Intro Section*/
+
+#downloadbox {float:left; width:260px; height:58px; border-top-right-radius: 9px;
+border-bottom-right-radius: 9px; background-color:#d7d8d9; margin-top:4px;
+}
+
+#introslideshow {float:right; width:500px; height:280px; background-color:#990066; margin-right:40px; margin-top:20px;
+}
+.displayframe { width:457px; height:293px; border:4px solid #FF8000; position:relative; margin-BOTTOM:36px; margin-left:18px
+}
+
+.sectiontitle  {width:272px; background:#0071ad; font-size:24px; line-height:40px; clear:both; float:left; color:#FFF; text-align:right; padding-right:22px; 
+}
+
+.divider {width:605px; border-top:#666 1px dashed; float:left; 
+}
+
+.textholder1 {width:320px; text-align:left; line-height:16px; clear: both; float:left; font-size:15px; color:#333;
+}
+
+.texty { -moz-padding-start: 46px; -webkit-padding-start: 46px; padding-top:26px; padding-left:46px; margin-bottom:13px;
+}
+.texty li { list-style-image: url(images/blue-bullet.png);
+}
+
+.textholder2 {width:360px; text-align:left; line-height:16px; clear: both; float:left; font-size:15px; color:#333;
+}
+
+
+.slideheader { margin-left:106px; margin-top:16px; color:#838588; font-size:18px;
+}
+
+.logoholder { float:left;
+}
+
+.slideheader2 { margin-left:79px; margin-top:26px; color:#838588; font-size:18px;
+}
+
+
+.vinylholder { text-align:center; margin-top:6px; margin-bottom:26px;
+}
+
+/*tables*/
+
+#worktable tr:nth-child(odd)		{ background-color:#c1ebb5; }
+#worktable tr:nth-child(even)		{ background-color:#fff; }
+#worktable tr:first-child {background:#356900;}
+
+#worktable { border:1px solid #666; border-collapse:collapse; border-spacing:0px; color:#454545; font-size:13px;
+}
+
+#worktabletop { background-color:#356900; color:#fff; text-align:center; line-height:32px;
+}
+
+
+#edutable tr:nth-child(odd)		{ background-color:#dcd4eb; }
+#edutable tr:nth-child(even)		{ background-color:#fff; }
+#edutable tr:first-child {background:#1c0069; color:#fff; text-align:center; line-height:32px;}
+
+#edutable { border:1px solid #666; border-collapse:collapse; border-spacing:0px; color:#454545; font-size:13px;
+}
+
+#edutabletop { background:#1c0069; color:#fff; text-align:center; line-height:32px;
+}
+
+.othertrainingdiv {text-align:left; margin-left:130px; color:#333; margin-top:6px;
+}
+
+/*personal contact*/
+
+.teyetal { color:#0071ad; font-weight:bold; font-size:18px; margin-bottom:4px;
+}
+
+.boldorange {color:#e26522; font-weight:bold; font-size:17px;
+}
+.boldgrey {color:#747474; font-weight:bold; font-size:17px;
+}
+
+.personalbox {clear:both; color:#404041; font-size:16px; margin: 57px 179px 26px 130px;
+
+}
+.contactbox {
+	margin: 97px 179px 26px 130px;
+	text-align: center;
+	line-height: 32px;
+	clear: both;
+}
+.df { color:#e26522; font-weight:bold; font-size:15px;
+}

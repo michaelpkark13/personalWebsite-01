@@ -1,0 +1,38 @@
+/* Tiny Carousel */
+#slider1 { height: 1%; overflow:hidden; padding: 0 0 10px;   }
+#slider1 .viewport { float: left; width: 240px; height: 125px; overflow: hidden; position: relative; }
+#slider1 .buttons { background:url("../images/buttons.png") no-repeat scroll 0 0 transparent; display: block; margin: 30px 10px 0 0; background-position: 0 -38px; text-indent: -999em; float: left; width: 39px; height: 37px; overflow: hidden; position: relative; }
+#slider1 .next { background-position: 0 0; margin: 30px 0 0 10px;  }
+#slider1 .disable { visibility: hidden; }
+#slider1 .overview { list-style: none; position: absolute; padding: 0; margin: 0; width: 240px; left: 0 top: 0; }
+#slider1 .overview li{ float: left; margin: 0 20px 0 0; padding: 1px; height: 121px; border: 1px solid #dcdcdc; width: 236px;}
+
+#slider2 { height: 1%; overflow:hidden; position: relative; padding: 0 0 10px;   }
+#slider2 .viewport { float: left; width: 420px; height: 158px; overflow: hidden; position: relative; border:1px #97999c solid; }
+#slider2 .buttons { background:url("../images/buttons.png") no-repeat scroll 0 0 transparent; display: block; margin: 60px 10px 0 0; background-position: 0 -38px; text-indent: -999em; float: left; width: 39px; height: 37px; overflow: hidden; position: relative; }
+#slider2 .next { background-position: 0 0; margin: 60px 0 0 10px; }
+#slider2 .disable { visibility: hidden; }
+#slider2 .overview { list-style: none; position: absolute; width:420px; left: 0 top: 0; }
+#slider2 .overview li{ float: left; margin: 6px 6px 0 0; padding: 1px; width:420px; }
+
+#slider3 { height: 1%; overflow:hidden; position: relative; padding: 2px 0 10px 28px;   }
+#slider3 .viewport { float: left; width: 742px; height: 167px; overflow: hidden; position: relative; border:1px #97999c solid; }
+#slider3 .buttons { background:url("../images/buttons.png") no-repeat scroll 0 0 transparent; display: block; margin: 60px 10px 0 0; background-position: 0 -38px; text-indent: -999em; float: left; width: 39px; height: 37px; overflow: hidden; position: relative; }
+#slider3 .next { background-position: 0 0; margin: 60px 0 0 10px; }
+#slider3 .disable { visibility: hidden; }
+#slider3 .overview { list-style: none; position: absolute; width: 742px; left: 0 top: 0; }
+#slider3 .overview li{ float: left; margin: 9px 13px 0 0; padding: 1px; width: 742px; text-align:center;  }
+
+#slider4 { height: 1%; overflow:hidden; position: relative; padding: 2px 0 10px 28px;   }
+#slider4 .viewport { float: left; width: 371px; height: 313px; overflow: hidden; position: relative; border:1px #97999c solid; }
+#slider4 .buttons { background:url("../images/buttons.png") no-repeat scroll 0 0 transparent; display: block; margin: 60px 10px 0 0; background-position: 0 -38px; text-indent: -999em; float: left; width: 39px; height: 37px; overflow: hidden; position: relative; }
+#slider4 .next { background-position: 0 0; margin: 60px 0 0 10px; }
+#slider4 .disable { visibility: hidden; }
+#slider4 .overview { list-style: none; position: absolute; width: 371px; left: 0 top: 0;height: 313px; }
+#slider4 .overview li{ float: left; margin:  0; padding: 0; width: 371px; height: 313px;  }
+
+#slider4 .pager { overflow:hidden; list-style: none; clear: both; margin: 0 0 0 45px; }
+#slider4 .pager li { float: left; }
+#slider4 .pagenum { background-color: #fff; text-decoration: none; text-align: center; padding: 2px 6px;
+font-size: 12px; margin-right: 2px; margin-top:3px; color: #555555; font-family:Arial, Helvetica, sans-serif;   display: block; border-radius:8px;  }
+#slider4 .active { color: #fff; background-color:  #555555; }

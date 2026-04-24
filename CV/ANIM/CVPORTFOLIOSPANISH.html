@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic Template</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-capable" content="no">
+  <meta name="generator" content="Bluefish 2.2.2" ><!--[if lte IE 9]>
+<meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'>
+<script type='text/javascript' src='http://ajax.googleapis.com/ajax/libs/chrome-frame/1/CFInstall.min.js'></script>
+<script>window.attachEvent('onload', function() { CFInstall.check({ mode: 'overlay'}) });</script>
+<![endif]-->
+  <script type="text/javascript" src="scripts/animations.js"></script>
+  <script type="text/javascript" src="scripts/actions.js"></script>
+  <style type="text/css">
+.body {margin:0; padding:0; 
+}
+
+.Stage {
+    position:absolute;
+    width: 800px;
+    height: 480px;
+}
+.Stage div[data-layer] {
+    position: inherit;
+    word-wrap:break-word;
+}
+#Stage1 {
+	background-color:#990066;
+	display:block;
+	height:280px;
+	width:500px;
+}
+#Image1 {
+	background-image:url('images/HTML5_Logo_32.png');
+	background-position:0% 0%;
+	background-size:100% 100%;
+	height:32px;
+	left:460px;
+	top:240px;
+	width:32px;
+}
+#Circle1 {
+	-webkit-transform:none;
+	background-color:transparent;
+	border:32px solid #4d0033;
+	border-radius:50%;
+	height:255px;
+	left:-70px;
+	opacity:0;
+	top:-70px;
+	width:265px;
+}
+#Circle2 {
+	-webkit-transform:none;
+	background-color:transparent;
+	border:32px solid #4d0033;
+	border-radius:50%;
+	height:105px;
+	left:270px;
+	opacity:0.13;
+	top:180px;
+	width:107px;
+}
+#GRAPHIC {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:170px;
+	line-height:56px;
+	opacity:1;
+	top:-200px;
+	width:329px;
+}
+#DESIGN {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:490px;
+	line-height:56px;
+	opacity:1;
+	top:310px;
+	width:329px;
+}
+#Circle3 {
+	-webkit-transform:none;
+	background-color:transparent;
+	border:12px dotted #ffffff;
+	border-radius:50%;
+	height:145px;
+	left:30px;
+	opacity:0;
+	top:-75px;
+	width:142px;
+}
+#Rect2 {
+	background-color:transparent;
+	
+	border-bottom:7px dashed #ffffff;
+	
+	height:60px;
+	left:510px;
+	top:150px;
+	width:700px;
+}
+#WEBDESIGN {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:43px;
+	line-height:56px;
+	opacity:1;
+	top:67px;
+	width:329px;
+}
+#ANIMATION {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	-webkit-transform:none;
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:-313px;
+	line-height:56px;
+	opacity:1;
+	top:110px;
+	width:329px;
+}
+#WHITEBOX {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:-20px;
+	opacity:0;
+	top:-60px;
+	width:11px;
+}
+#WHITEBOX1 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:160px;
+	opacity:0;
+	top:-50px;
+	width:11px;
+}
+#WHITEBOX3 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:240px;
+	top:300px;
+	width:11px;
+}
+#WHITEBOX5 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:280px;
+	top:120px;
+	width:11px;
+}
+#WHITEBOX6 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:320px;
+	top:310px;
+	width:11px;
+}
+#WHITEBOX7 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:370px;
+	top:-40px;
+	width:11px;
+}
+#WHITEBOX9 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:580px;
+	top:130px;
+	width:11px;
+}
+#WHITEBOX10 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:520px;
+	top:320px;
+	width:11px;
+}
+#WHITEBOX11 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:130px;
+	top:300px;
+	width:11px;
+}
+#WHITEBOX12 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:240px;
+	top:-40px;
+	width:11px;
+}
+#WHITEBOX13 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:290px;
+	top:340px;
+	width:11px;
+}
+#WHITEBOX14 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:10px;
+	top:310px;
+	width:11px;
+}
+#WHITEBOX2 {
+	background-color:#ffffff;
+	border:32px none #4d0033;
+	height:15px;
+	left:180px;
+	top:-40px;
+	width:11px;
+}
+#MUSIC {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:510px;
+	line-height:56px;
+	opacity:1;
+	top:30px;
+	width:329px;
+}
+#ART {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	color:rgba(248,248,248,1.000);
+	font-family:Trebuchet MS, Helvetica, sans-serif;
+	font-size:56px;
+	font-weight:bold;
+	height:52px;
+	left:170px;
+	line-height:56px;
+	opacity:1;
+	top:110px;
+	width:329px;
+}
+#AND {
+	-webkit-text-stroke-color:rgba(255,255,255,1.000);
+	-webkit-text-stroke-width:0px;
+	border-top-left-radius:0px;
+	color:rgba(248,248,248,1.000);
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:69px;
+	font-weight:bold;
+	height:52px;
+	left:190px;
+	line-height:56px;
+	opacity:0;
+	top:110px;
+	width:329px;
+}
+#Circle4 {
+	-webkit-transform:none;
+	background-color:transparent;
+	border:32px solid #4d0033;
+	border-radius:50%;
+	height:95px;
+	left:280px;
+	opacity:0;
+	top:190px;
+	width:96px;
+}
+#Circle5 {
+	background-color:transparent;
+	border:2px solid #f8f8f8;
+	border-radius:50%;
+	height:90px;
+	left:170px;
+	opacity:0;
+	top:90px;
+	width:90px;
+}
+#Circle1.Anim1 { -webkit-animation:Circle1_Anim1 11.2s ease 0s 1 normal both; }
+#Circle2.Anim1 { -webkit-animation:Circle2_Anim1 15.1s ease 0s 1 normal both; }
+#Text2.Anim1 { -webkit-animation:Text2_Anim1 4.9s ease 2.1s 1 normal both; }
+#Text3.Anim1 { -webkit-animation:Text3_Anim1 4.9s ease 2.1s 1 normal both; }
+#Circle3.Anim1 { -webkit-animation:Circle3_Anim1 4.8s ease 0s 1 normal both; }
+#Rect2.Anim1 { -webkit-animation:Rect2_Anim1 5.5s ease 0s 1 normal both; }
+#I.Anim1 { -webkit-animation:I_Anim1 1.9s ease 4.8s   ; }
+#N.Anim1 { -webkit-animation:N_Anim1 2.8s ease 3.7s 1 normal both; }
+#O.Anim1 { -webkit-animation:O_Anim1 2.8s ease 3.8s 1 normal both; }
+#A.Anim1 { -webkit-animation:A_Anim1 3.2s ease 3.7s 1 normal both; }
+#T.Anim1 { -webkit-animation:T_Anim1 2.9s ease 3.9s 1 normal both; }
+#M.Anim1 { -webkit-animation:M_Anim1 2.8s ease 4.1s 1 normal both; }
+#Text7.Anim1 { -webkit-animation:Text7_Anim1 2.8s ease 4.1s 1 normal both; }
+#Text6.Anim1 { -webkit-animation:Text6_Anim1 2.8s ease 4.1s 1 normal both; }
+#Text4.Anim1 { -webkit-animation:Text4_Anim1 2.8s ease 4.1s 1 normal both; }
+#ANIMATION.Anim1 { -webkit-animation:ANIMATION_Anim1 2.3s ease 4.2s 1 normal both; }
+#WHITEBOX.Anim1 { -webkit-animation:WHITEBOX_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX1.Anim1 { -webkit-animation:WHITEBOX1_Anim1 0.6s ease 6.4s   ; }
+#WHITEBOX3.Anim1 { -webkit-animation:WHITEBOX3_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX5.Anim1 { -webkit-animation:WHITEBOX5_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX6.Anim1 { -webkit-animation:WHITEBOX6_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX7.Anim1 { -webkit-animation:WHITEBOX7_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX9.Anim1 { -webkit-animation:WHITEBOX9_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX10.Anim1 { -webkit-animation:WHITEBOX10_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX11.Anim1 { -webkit-animation:WHITEBOX11_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX12.Anim1 { -webkit-animation:WHITEBOX12_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX13.Anim1 { -webkit-animation:WHITEBOX13_Anim1 0.6s ease 6.4s 1 normal both; }
+#WHITEBOX14.Anim1 { -webkit-animation:WHITEBOX14_Anim1 0.6s ease 6.4s 1 normal both; }
+#MUSIC.Anim1 { -webkit-animation:MUSIC_Anim1 3.8s ease 6.1s 1 normal both; }
+#ART.Anim1 { -webkit-animation:ART_Anim1 3.8s ease 6.1s 1 normal both; }
+#AND.Anim1 { -webkit-animation:AND_Anim1 1.9s ease 8s 1 normal both; }
+#Circle4.Anim1 { -webkit-animation:Circle4_Anim1 0.4s ease 10.1s 1 normal both; }
+#Circle5.Anim1 { -webkit-animation:Circle5_Anim1 2.3s ease 8.2s 1 normal both; }
+@-webkit-keyframes Circle1_Anim1 {
+	0% {
+		-webkit-transform:none;
+		border:32px solid #4d0033;
+		left:-70px;
+		opacity:0;
+		top:-70px;
+	}
+	11.4286% {
+		opacity:0.28;
+	}
+	88.5714% {
+		opacity:0.28;
+	}
+	100% {
+		left:360px;
+		opacity:0.01;
+		top:180px;
+	}
+}
+@-webkit-keyframes Circle2_Anim1 {
+	0% {
+		-webkit-transform:none;
+		border:32px solid #4d0033;
+		height:105px;
+		left:270px;
+		opacity:0.13;
+		top:180px;
+		width:107px;
+	}
+	5.29801% {
+		opacity:0.54;
+	}
+	61.5894% {
+		opacity:0.54;
+	}
+	68.2119% {
+		opacity:0.136776;
+	}
+	69.5364% {
+		opacity:0.01;
+	}
+	79.4702% {
+		opacity:0;
+	}
+	95.3642% {
+		height:332px;
+		left:30px;
+		top:-47px;
+		width:347px;
+	}
+	100% {
+		height:591px;
+		left:-80px;
+		top:-190px;
+		width:598.571px;
+	}
+}
+@-webkit-keyframes Text2_Anim1 {
+	0% {
+		-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+	}
+	20.4082% {
+		-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+		left:170px;
+		top:-250px;
+	}
+	95% {
+		left:160px;
+		top:320px;
+	}
+	100% {
+		left:160px;
+		top:320px;
+	}
+}
+@-webkit-keyframes Text3_Anim1 {
+	0% {
+		-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+		left:490px;
+		top:310px;
+	}
+	20.4082% {
+		-webkit-transform: translate(-220px, 110px) rotate(90deg) scale(0.974536, 0.974536);
+		left:490px;
+		top:320px;
+	}
+	95% {
+		left:490px;
+		top:-200px;
+	}
+	100% {
+		left:490px;
+		top:-200px;
+	}
+}
+@-webkit-keyframes Circle3_Anim1 {
+	0% {
+		opacity:0;
+	}
+	35.4167% {
+		opacity:0;
+	}
+	58.3333% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	79.1667% {
+		-webkit-transform:none;
+		height:40px;
+		left:30px;
+		opacity:0;
+		top:30px;
+		width:40px;
+	}
+	85.4167% {
+		height:145.714px;
+		left:-20px;
+		opacity:1;
+		top:-20px;
+		width:142.857px;
+	}
+	93.75% {
+		opacity:1;
+	}
+	97.9167% {
+		height:261.429px;
+		left:-90px;
+		top:-80px;
+		width:266.714px;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes Rect2_Anim1 {
+	0% {
+		-webkit-transform:none;
+	}
+	69.0909% {
+		-webkit-transform:none;
+		background-color:transparent;
+		border:12px none #ffffff;
+		border-bottom:7px dashed #ffffff;
+		border-left:12px none #ffffff;
+		border-top:12px none #ffffff;
+		left:510px;
+		top:150px;
+	}
+	100% {
+		left:-710px;
+		top:150px;
+	}
+}
+@-webkit-keyframes Text1_Anim1 {
+	/*
+	group { Fade(1):props(o) type(in); frames: 0 33.3333; }
+	group { Disappear(1):props(o); frames: 66.6667 100; }
+	*/
+	0% {
+		color:rgba(248,248,248,1.000);
+		height:52px;
+		left:43px;
+		line-height:56px;
+		opacity:0;
+		top:67px;
+		width:329px;
+	}
+	33.3333% {
+		opacity:1;
+	}
+	66.6667% {
+		opacity:1;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes ANIMATION_Anim1 {
+	0% {
+		-webkit-transform:none;
+		left:-326px;
+		top:110px;
+	}
+	43.4783% {
+		-webkit-transform:none;
+		left:-326px;
+		top:110px;
+	}
+	78.2609% {
+		left:110px;
+		opacity:1;
+		top:110px;
+	}
+	95.6522% {
+		-webkit-transform:none;
+		height:52px;
+		opacity:1;
+		width:329px;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes WHITEBOX_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:120px;
+		opacity:1;
+		top:120px;
+	}
+	100% {
+		left:-20px;
+		top:-60px;
+	}
+}
+@-webkit-keyframes WHITEBOX1_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:150px;
+		opacity:1;
+		top:120px;
+	}
+	100% {
+		left:160px;
+		top:-50px;
+	}
+}
+@-webkit-keyframes WHITEBOX3_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:210px;
+		opacity:1;
+		top:130px;
+	}
+	100% {
+		left:240px;
+		top:300px;
+	}
+}
+@-webkit-keyframes WHITEBOX5_Anim1 {
+	0% {
+		-webkit-transform:none;
+		left:280px;
+		opacity:0;
+		top:120px;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:280px;
+		opacity:1;
+		top:120px;
+	}
+	100% {
+		left:300px;
+		top:-40px;
+	}
+}
+@-webkit-keyframes WHITEBOX6_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:300px;
+		opacity:1;
+		top:130px;
+	}
+	100% {
+		left:320px;
+		top:310px;
+	}
+}
+@-webkit-keyframes WHITEBOX7_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:330px;
+		opacity:1;
+		top:120px;
+	}
+	100% {
+		left:400px;
+		top:-40px;
+	}
+}
+@-webkit-keyframes WHITEBOX9_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:360px;
+		opacity:1;
+		top:130px;
+	}
+	100% {
+		-webkit-transform:none;
+		left:580px;
+		top:130px;
+	}
+}
+@-webkit-keyframes WHITEBOX10_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:330px;
+		opacity:1;
+		top:140px;
+	}
+	100% {
+		left:520px;
+		top:320px;
+	}
+}
+@-webkit-keyframes WHITEBOX11_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:160px;
+		opacity:1;
+		top:140px;
+	}
+	100% {
+		left:130px;
+		top:300px;
+	}
+}
+@-webkit-keyframes WHITEBOX12_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:230px;
+		opacity:1;
+		top:140px;
+	}
+	100% {
+		left:240px;
+		top:-40px;
+	}
+}
+@-webkit-keyframes WHITEBOX13_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:280px;
+		opacity:1;
+		top:140px;
+	}
+	100% {
+		left:290px;
+		top:340px;
+	}
+}
+@-webkit-keyframes WHITEBOX14_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:120px;
+		opacity:1;
+		top:140px;
+	}
+	100% {
+		left:10px;
+		top:310px;
+	}
+}
+@-webkit-keyframes WHITEBOX2_Anim1 {
+	0% {
+		-webkit-transform:none;
+		opacity:0;
+	}
+	16.6667% {
+		-webkit-transform:none;
+		left:180px;
+		opacity:1;
+		top:120px;
+	}
+	100% {
+		left:180px;
+		top:-40px;
+	}
+}
+@-webkit-keyframes MUSIC_Anim1 {
+	0% {
+		-webkit-transform:none;
+	}
+	26.3158% {
+		-webkit-animation-timing-function:ease-out;
+		-webkit-transform:none;
+		left:510px;
+		top:30px;
+	}
+	55.2632% {
+		left:200px;
+		opacity:1;
+		top:30px;
+	}
+	78.9474% {
+		left:200px;
+		opacity:1;
+		top:60px;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes ART_Anim1 {
+	0% {
+		-webkit-animation-timing-function:ease-out;
+		-webkit-transform:none;
+	}
+	26.3158% {
+		-webkit-animation-timing-function:ease-out;
+		-webkit-transform:none;
+		left:-170px;
+		top:200px;
+	}
+	55.2632% {
+		-webkit-animation-timing-function:ease-out;
+		left:103px;
+		opacity:1;
+		top:200px;
+	}
+	78.9474% {
+		left:103px;
+		opacity:1;
+		top:160px;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes AND_Anim1 {
+	0% {
+		left:190px;
+		opacity:0;
+		top:110px;
+	}
+	21.0526% {
+		left:190px;
+		opacity:1;
+		top:110px;
+	}
+	57.8947% {
+		opacity:1;
+	}
+	100% {
+		opacity:0;
+	}
+}
+@-webkit-keyframes Circle4_Anim1 {
+	0% {
+		-webkit-animation-timing-function:linear;
+		height:95px;
+		left:280px;
+		opacity:0;
+		top:190px;
+		width:96px;
+	}
+	100% {
+		-webkit-animation-timing-function:linear;
+		-webkit-transform:none;
+		border:32px solid #4d0033;
+		height:105px;
+		left:270px;
+		opacity:0.11;
+		top:180px;
+		width:107px;
+	}
+}
+@-webkit-keyframes Circle5_Anim1 {
+	0% {
+		-webkit-transform:none;
+		height:90px;
+		left:170px;
+		opacity:0;
+		top:90px;
+		width:90px;
+	}
+	43.4783% {
+		-webkit-transform:none;
+		height:45px;
+		left:190px;
+		opacity:0;
+		top:110px;
+		width:47px;
+	}
+	78.2609% {
+		opacity:1;
+	}
+	100% {
+		height:143px;
+		left:140px;
+		opacity:0;
+		top:60px;
+		width:146px;
+	}
+}</style>
+  <script type="text/javascript">
+
+// @animator managed scripts.
+// please do not remove.
+
+$ax_config = [
+{
+	id: "Stage1", active: true, state: "normal",
+	animations: [
+		{
+			id: "Anim1", duration:"10.5s", iteration:"infinite", autoPlay:true,
+			keyframes: [
+				{ id: "Circle1_Anim1", layer: "Circle1", active: true, delay: "0s", duration: "10.5s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Circle2_Anim1", layer: "Circle2", active: true, delay: "0s", duration: "15.1s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Text2_Anim1", layer: "GRAPHIC", active: true, delay: "2.1s", duration: "4.9s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Text3_Anim1", layer: "DESIGN", active: true, delay: "2.1s", duration: "4.9s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Circle3_Anim1", layer: "Circle3", active: true, delay: "0s", duration: "4.8s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Rect2_Anim1", layer: "Rect2", active: true, delay: "0s", duration: "5.5s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Text1_Anim1", layer: "WEBDESIGN", active: true, delay: "0.4s", duration: "3s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "ANIMATION_Anim1", layer: "ANIMATION", active: true, delay: "4.2s", duration: "2.3s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX_Anim1", layer: "WHITEBOX", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX1_Anim1", layer: "WHITEBOX1", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX3_Anim1", layer: "WHITEBOX3", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX5_Anim1", layer: "WHITEBOX5", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX6_Anim1", layer: "WHITEBOX6", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX7_Anim1", layer: "WHITEBOX7", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX9_Anim1", layer: "WHITEBOX9", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX10_Anim1", layer: "WHITEBOX10", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX11_Anim1", layer: "WHITEBOX11", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX12_Anim1", layer: "WHITEBOX12", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX13_Anim1", layer: "WHITEBOX13", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX14_Anim1", layer: "WHITEBOX14", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "WHITEBOX2_Anim1", layer: "WHITEBOX2", active: true, delay: "6.4s", duration: "0.6s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "MUSIC_Anim1", layer: "MUSIC", active: true, delay: "6.1s", duration: "3.8s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "ART_Anim1", layer: "ART", active: true, delay: "6.1s", duration: "3.8s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "AND_Anim1", layer: "AND", active: true, delay: "8s", duration: "1.9s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Circle4_Anim1", layer: "Circle4", active: true, delay: "10.1s", duration: "0.4s", iteration: "1", direction: "normal", timing: "ease" },
+				{ id: "Circle5_Anim1", layer: "Circle5", active: true, delay: "8.2s", duration: "2.3s", iteration: "1", direction: "normal", timing: "ease" }
+			]
+		}
+	],
+}
+];
+</script>
+</head>
+<body>
+  <div id="Stage1" class="Stage" data-layer="lock:true;">
+    <div id="Circle1" data-layer="type:circle;lock:false;"></div>
+    <div id="Circle2" data-layer="type:circle;lock:false;"></div>
+    <div id="Image1" data-layer="type:image;lock:true;"></div>
+    <div id="GRAPHIC" data-layer="type:text;lock:true;">GRAFICO</div>
+    <div id="DESIGN" data-layer="type:text;lock:true;">DISEÑO</div>
+    <div id="Circle3" data-layer="type:circle;lock:true;"></div>
+    <div id="WEBDESIGN" data-layer="type:text;lock:true;">DISEÑO WEB</div>
+    <div id="Rect2" data-layer="type:rect;current:false;lock:false;"></div>
+    <div id="ANIMATION" data-layer="type:text;lock:false;">ANIMACIÓN</div>
+    <div id="WHITEBOX" data-layer="type:rect;"></div>
+    <div id="WHITEBOX1" data-layer="type:rect;"></div>
+    <div id="WHITEBOX3" data-layer="type:rect;"></div>
+    <div id="WHITEBOX5" data-layer="type:rect;"></div>
+    <div id="WHITEBOX6" data-layer="type:rect;"></div>
+    <div id="WHITEBOX7" data-layer="type:rect;"></div>
+    <div id="WHITEBOX9" data-layer="type:rect;"></div>
+    <div id="WHITEBOX10" data-layer="type:rect;"></div>
+    <div id="WHITEBOX11" data-layer="type:rect;"></div>
+    <div id="WHITEBOX12" data-layer="type:rect;"></div>
+    <div id="WHITEBOX13" data-layer="type:rect;"></div>
+    <div id="WHITEBOX14" data-layer="type:rect;"></div>
+    <div id="WHITEBOX2" data-layer="type:rect;"></div>
+    <div id="MUSIC" data-layer="type:text;">MÚSICA</div>
+    <div id="ART" data-layer="type:text;">ARTE</div>
+    <div id="AND" data-layer="type:text;">&amp;</div>
+    <div id="Circle4" data-layer="type:circle;"></div>
+    <div id="Circle5" data-layer="type:circle;"></div>
+  </div>
+</body>
+</html>

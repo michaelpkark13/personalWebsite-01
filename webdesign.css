@@ -1,0 +1,50 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*Webdesignportfolio bits*/
+
+#webheader {width:900px; margin-top:6px; background-color:#0071ad; height:76px; text-align:left; 
+}
+
+#webheadertext {font-size:45px; color:#fff; position: relative; left:510px; top:-37px; 
+}
+
+.webdivider {width:900px; border-top:#666 1px dashed; float:left; margin-bottom:17px; 
+}
+
+.introtext { color:#58595b; margin-left:33px; margin-top:13px; margin-bottom:13px; 
+}
+
+.leftwebpagebox { border: 1px solid #c1c3c4; margin-left:33px; padding: 13px; float:left; margin-bottom:13px;
+}
+
+a:hover img.leftwebpagebox {
+	border: solid 1px #CCC;
+	-moz-box-shadow: 1px 1px 5px #999;
+	-webkit-box-shadow: 1px 1px 5px #999;
+        box-shadow: 1px 1px 5px #999;
+}
+
+.textrightbox {float:left; margin-left:27px; font-size:13px;
+}
+
+.clientbox {background:#0071ad; font-size:19px; line-height:33px;  color:#FFF;padding-left:13px; padding-right:13px; margin-top:0;
+}
+
+.blueheader { color:#0071ad; margin-top:13px; margin-bottom:3px;
+}
+
+.parra {width:460px; margin-top:3px; padding-top:3px;
+}
+
+.textrightbox ul { list-style-type: none; margin-bottom:13px; width:460px;
+}
+
+.textrightbox li {  background-image: url(CV/images/blue-bullet-smll.png);
+    background-repeat: no-repeat;
+    background-position: 0px 6px;
+    padding-left: 17px;
+	line-height:19px;
+}
+
+#footer {width:900px; margin-top:6px; background-color:#0071ad; color: #fff; text-align: center;}

@@ -1,0 +1,369 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	background-color:#333;
+	background-repeat: repeat-x;
+	margin-top:0;
+	border:0px;
+}
+
+#main {width:1024px; min-width:842px; background-color:#000000; margin-top:0;margin:0px; 
+	border-right:#646464 solid 1px; border-left:#646464 solid 1px;
+}
+
+
+
+
+#topspacing{height:40px;
+}
+
+#headertextbox{width:83%; height:70px;float:left;padding-left:10px;
+}
+
+
+#headerimage {width:15%; height:70px;background-image: url(images/familycrest.png);
+	background-position:right;
+	background-repeat:no-repeat;
+	float:left;
+}
+
+#contentholder {width:100%; min-hight:200px; clear:both; border-bottom:#a5a5a5 solid 1px;
+}
+
+#menusection {width:18%; min-height:100px; padding-left: 10px; float:left;
+}
+
+ul. a {	color:#666666;
+	font-family: "Courier New", Courier, monospace;
+	font-size:17px;
+	font-weight: 500;
+	margin-top:6px;
+}
+
+
+
+.mainlinks {
+	color:#666666;
+	font-family: "Courier New", Courier, monospace;
+	font-size:17px;
+	font-weight: 500;
+	margin-top:6px;
+	line-height:20px;
+}
+
+
+.mainlinks a:link, a:visited { 
+		color:#E8E8E8;
+	
+	text-decoration:none
+	}
+.mainlinks a:hover, a:active { 	
+			color: #FFFFFF;
+	
+	text-decoration:none
+	}
+
+
+.gallery {
+				zoom:1;
+				width:auto;
+				float:left;				
+			}
+			.gallery a {
+				display:block;
+				float:left;
+				margin:2px;
+				padding:2px;
+				opacity:0.87;
+				text-align:center;
+			}
+			.gallery a:hover {
+				opacity:1;
+			}
+			.gallery a img {
+				border:none;
+				display:block;
+			}
+			.gallery a#vlightbox{display:none}
+
+
+.gallery {
+				zoom:1;
+				width:auto;
+				float:left;				
+			}
+			.gallery a {
+				display:block;
+				float:left;
+				margin:2px;
+				padding:2px;
+				opacity:0.87;
+				text-align:center;
+			}
+			.gallery a:hover {
+				opacity:1;
+			}
+			.gallery a img {
+				border:none;
+				display:block;
+			}
+			.gallery a#vlightbox{display:none}
+
+.gallery2 {
+				zoom:1;
+				width:auto;
+							
+			}
+			.gallery2 a {
+				display:block;
+				float:left;
+				margin:2px;
+				padding:2px;
+				opacity:0.87;
+				text-align:center;
+			}
+			.gallery2 a:hover {
+				opacity:1;
+			}
+			.gallery2 a img {
+				border:none;
+				display:block;
+			}
+			.gallery2 a#vlightbox{display:none}
+
+
+
+#6space {height:6px; width:80%;
+}
+
+
+#flashpart {width:86%; min-height:130px;float:left; padding-top:6px; font-size:12px; text-align:center;
+}
+
+.clearitup {clear:both;
+}
+#bottomsection {width:100%; 
+}
+
+#starsection {width :100%; height:32px;
+}
+.juststars {width:100%; height:15px; background-image: url(images/star.png); background-repeat: repeat-x; background-position:bottom;
+}
+#tickertext {width:100%; height:18px; font-family: "Courier New", Courier, monospace;  color:#666666;
+}
+
+#lateststuff {width:100%; height:200px; 
+}
+#latestwork {width:40%; height:160px; float:left;
+}
+#current {width:60%; height:160px; float:left;
+}
+.spacey {width:100%; height:10px;
+}
+.spacey2 {width:100%; height:32px;
+}
+#latestext {width:8%; height:170px; border-left:#9a9a9a solid thin; margin-left:12px;margin-top:0px; font-family:"Courier New", Courier, monospace; color:#666666; font-size:18px; 
+padding-left:2px; line-height:13px; float:left;
+}
+#latestworkpicture {width:200px; height:150px; float:left;
+}
+
+.currentheading {width:260px; height:18px; border-bottom: solid thin #9a9a9a;  font-family: "Courier New", Courier, monospace; font-size:16px; color: #666666; padding-left:2px;
+} 
+#currentext {width:320px; margin-top:6px;
+}
+
+/*/////////////////////////////layout php///////////////////////////////////*/
+
+#header {
+	width:100%;
+	height:70px;
+	border-bottom:#CCCCCC solid 1px;
+	background-color:#000000
+	
+}
+#controls {width:116px; height:100%; padding-left: 10px; float:left;
+}
+
+
+/*/////////////////////////////who section///////////////////////////////////*/
+
+#whoami {width:52%; min-height:130px;float:left; padding-top:18px; font-size:12px; padding-left:20px; 
+}
+#links {width:82%; min-height:130px;float:left; padding-top:18px; font-size:12px; padding-left:20px; 
+}
+#whophoto {width:20%; float:left; padding-top:43px;
+}
+#whotext {padding-left:26px;
+}
+/*////////////////////////////influences////////////////////////////////////*/
+
+#influencesholder {width:76%; float:left; 
+}
+.influences {width:95%; float:left; padding-top:0; font-size:12px; padding-left:20px; margin-top:0;
+}
+.influencestop {width:90%; float:left; padding-top:6px; font-size:12px; padding-left:20px; margin-top:o;
+}
+
+.influencespicture {width:160px; height:100px; background-color:#999999; margin-top:16px; float:right;
+}
+#menusection4influences {width:18%; height:100%; padding-left: 10px; float:left;
+}
+/*///////////////////////////////////artwork////////////////////////////////////////*/
+
+#galleryartholder {width:80%; float:left; height:600px;
+}
+/*/////////////////////////////////TextStyles/////////////////////////////////////*/
+
+.mainlinks {
+	color:#666666;
+	font-family: "Courier New", Courier, monospace;
+	font-size:17px;
+	font-weight: 500;
+	margin-top:6px;
+	letter-spacing:normal;
+}
+
+
+	.mainlinks a:link { 
+		color:#666666;
+		text-decoration:none
+	}
+	.mainlinks a:visited { 
+		color:#666666;
+		text-decoration:none
+	}
+	.mainlinks a:hover, a:active { 	
+			color: #FFFFFF;
+		text-decoration:none
+	}
+
+.smalllinks {
+	color:#666666;
+	font-family: "Courier New", Courier, monospace;
+	font-size:12px;
+	
+	margin-top:6px;
+}
+
+
+	.smalllinks a:link { 
+		color:#666666;
+		text-decoration:none
+	}
+	.smalllinks a:visited { 
+		color:#666666;
+		text-decoration:none
+	}
+	.smalllinks a:hover, a:active { 	
+			color: #FFFFFF;
+		text-decoration:none
+	}
+
+
+
+
+.headertext {font-family: "Century Gothic", verdana, Arial, Helvetica, sans-serif;
+	font-size:18pt;
+	color:#CCCCCC; 
+	
+} 
+.headertext a:link {
+	color:#FFFFFF; text-decoration:none;
+	
+	}
+
+	
+.headertext a:visited {
+	color:#CCCCCC;
+	}
+
+.headertext a:hover, a:active {
+	color:#CCCCCC;
+	}
+
+a:link {color:#808080;
+}
+a:hover {color:#CCCCCC;
+}
+
+
+.headingtext {
+	font-family: "Century Gothic", verdana, Arial, Helvetica, sans-serif;
+	font-size:18pt;
+	color:#CCCCCC;
+	}
+.h1{
+	font-family: "Century Gothic", verdana, Arial, Helvetica, sans-serif;
+	font-size:17pt;
+	color:#CCCCCC;
+	font-weight:600;
+	}
+	
+.subheadingtext {
+	font-family: "Century Gothic", verdana, Arial, Helvetica, sans-serif;
+	font-size:13pt;
+	color:#CCCCCC;
+	}
+
+.style4 {color: #FFFFFF}
+.style1 {color: #FFFFFF}
+
+.generaltext1 {
+	font-family: "Courier New", Courier, monospace;
+	font-size:12px;
+	color:#CCCCCC;
+	
+	
+}  
+.generaltext2 {
+	font-family: "Courier New", Courier, monospace;
+	font-size:14px;
+	color:#CCCCCC;
+	line-height: 14px;
+	
+}  
+
+.generaltext3 {
+	font-family: "Courier New", Courier, monospace;
+	font-size:14px;
+	color:#666666;
+	line-height: 14px;
+	text-decoration:none;
+	 
+	
+}  
+
+.quote {padding-left:12px;padding-right:18px; color:#999999; 
+}
+
+.textual {width:64%;float:left; border-bottom:#666666 thin solid
+}
+
+
+/*///////////////////////////////arrtwork//////////////////////////////*/
+
+.artboxholder {height:80px; margin-left:32px; float:left;
+}
+.artworklinkstextholder {width:48%;height:80px; margin-left:18px; float:left; margin-top:12px;
+} 
+
+#artwork {width:95%; float:left; padding-top:0; font-size:12px; padding-left:20px; margin-top:0;
+}
+.subheader { clear:both; font-family: "Century Gothic", verdana, Arial, Helvetica, sans-serif;
+	font-size:13pt;
+	color:#CCCCCC;
+}
+
+#paintingholder {width:86%; float:left; 
+}
+
+.painting { padding-left:42px;
+}
+#paintfootblock {height:33px;
+}
+.paintseparator {width:188px; line-height:11px; float:left; color:#999999; font-size:11px; margin-right:2px; margin-left:1px;
+}
+.paintseparator2 {width:128px; line-height:11px; float:left; color:#999999; font-size:10px; margin-right:2px; margin-left:1px;
+}

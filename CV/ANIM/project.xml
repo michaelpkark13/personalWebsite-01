@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE project PUBLIC "-//DaVinci Software Lab//DTD Animator Project 1.0//EN" "http://www.davincisdk.com/DTDs/AnimatorProject-1.0.dtd">
+<project version="1.0">
+    <template></template>
+    <index></index>
+    <initial></initial>
+    <publish></publish>
+    <library></library>
+    <export>
+        <string>Mobile</string>
+        <string>Dynamic</string>
+    </export>
+</project>

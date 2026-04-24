@@ -1,0 +1,397 @@
+﻿Started: 21/02/2013 06:34 p.m.
+
+data\images\'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.jpg - Put operation successful
+data\images\000_2743.jpg - Put operation successful
+data\images\01590038_der_wasserfall.jpg - Put operation successful
+data\images\227019_kandinsky8g.jpg - Put operation successful
+data\images\4Guy.jpg - Put operation successful
+data\images\800pxCaravaggio.emmaus.750pix.jpg - Put operation successful
+data\images\afficionadobypablopicasso.jpg - Put operation successful
+data\images\akiramotorcycle.jpg - Put operation successful
+data\images\Beck_modernguilt_wideweb_gammaorphans.jpg - Put operation successful
+data\images\dance2.jpg - Put operation successful
+data\images\Devon015.jpg - Put operation successful
+data\images\dragonfly.jpg - error occurred - An FTP error occurred - cannot put dragonfly.jpg.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+Connected to MichaelpaRKINSON.
+data\images\DSCF0072.jpg - skipped
+data\images\duality.jpg - Put operation successful
+data\images\editedorangetrees2.jpg - Put operation successful
+data\images\eyeof.jpg - Put operation successful
+data\images\Franz_MarcBirds_(Vgel)_(1914).jpg - Put operation successful
+data\images\Franz_Marc_020.jpg - Put operation successful
+data\images\hendrix.jpg - Put operation successful
+data\images\john_martin_001.jpg - Put operation successful
+data\images\latestwork.png - Put operation successful
+data\images\makingstringpainting.jpg - Put operation successful
+data\images\Marcdeer_in_a_monastery_garden.jpg - Put operation successful
+data\images\Michael-Parkinson-and-a-child.jpg - Put operation successful
+data\images\Michael-Parkinson-Jarocha-Dance.jpg - Put operation successful
+data\images\Michael-Parkinson_CompassionInTheFaceOfAdversity2009.jpg - Put operation successful
+data\images\Michael-Parkinson_Controllers2009.jpg - Put operation successful
+data\images\Michael-Parkinson_FemaleStudyWithVision2010.jpg - Put operation successful
+data\images\Michael-Parkinson_FromTheHeart.jpg - Put operation successful
+data\images\Michael-Parkinson_ReincarnationBetrayalAndANew-Life.jpg - Put operation successful
+data\images\MParkinson_Ajna2010.jpg - Put operation successful
+data\images\mucha2.jpg - Put operation successful
+data\images\mudwoman.jpg - Put operation successful
+data\images\rgw_charles_wideweb__470x331,0.jpg - Put operation successful
+data\images\rockin7.jpg - Put operation successful
+data\images\seagullcropped.jpg - error occurred - An FTP error occurred - cannot put seagullcropped.jpg.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+data\images\seawaterfixed.jpg - Put operation successful
+data\images\sketches\alienaztec.jpg - Put operation successful
+data\images\sketches\claresketch.jpg - Put operation successful
+data\images\sketches\coloursketchy.jpg - Put operation successful
+data\images\sketches\courtyard.jpg - Put operation successful
+data\images\sketches\marisketch.jpg - Put operation successful
+data\images\sketches\michael-parkinson-cuban-salsa-drawing.jpg - Put operation successful
+data\images\sketches\Michael-Parkinson-Mexican-Family-Sketch.jpg - Put operation successful
+data\images\sketches\Michael-Parkinson-protectors-of-worlds.jpg - Put operation successful
+data\images\sketches\MParkinson2009Pour_forth_waters_and_shed_masks.jpg - Put operation successful
+data\images\sketches\MParkinson2009_PlazaDeSantoDomingo_MexicoCity2.jpg - Put operation successful
+data\images\sketches\MParkinson_PlazaDeSantoDomingo_MexicoCity1.jpg - Put operation successful
+data\images\sketches\MParkinson_UrbangirlSketch.jpg - Put operation successful
+data\images\sketches\sketch2.jpg - Put operation successful
+data\images\sketches\sketch3.jpg - Put operation successful
+data\images\thunderbird.jpg - Put operation successful
+data\images\tiki.jpg - Put operation successful
+data\images\TOWERBLOCK.jpg - Put operation successful
+data\images\tschorr_theworldwelivein.jpg - Put operation successful
+data\images\tumblr_kseikpjqML1qz5g75o1_r1_500.jpg - Put operation successful
+data\images\ulysses_31_232_1024.jpg - Put operation successful
+data\images\Unfinishedmelody.jpg - Put operation successful
+data\images\Water.jpg - Put operation successful
+data\images\wilfredolam.jpg - Put operation successful
+data\thumbnails\'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.png - Put operation successful
+data\thumbnails\000_2743.png - Put operation successful
+data\thumbnails\01590038_der_wasserfall.png - Put operation successful
+data\thumbnails\227019_kandinsky8g.png - Put operation successful
+data\thumbnails\4Guy.png - Put operation successful
+data\thumbnails\800pxCaravaggio.emmaus.750pix.png - Put operation successful
+data\thumbnails\afficionadobypablopicasso.png - Put operation successful
+data\thumbnails\ajna-thmb.jpg - Put operation successful
+data\thumbnails\akiramotorcycle.png - Put operation successful
+data\thumbnails\alienaztec-thmb.jpg - Put operation successful
+data\thumbnails\andachild-thmb.jpg - Put operation successful
+data\thumbnails\Beck_modernguilt_wideweb_gammaorphans.png - Put operation successful
+data\thumbnails\citygirl-thmb.jpg - Put operation successful
+data\thumbnails\clare-thmb.jpg - Put operation successful
+data\thumbnails\coloursketch-thmb.jpg - Put operation successful
+data\thumbnails\compassion-thmb.jpg - Put operation successful
+data\thumbnails\controllers-thmb.jpg - Put operation successful
+data\thumbnails\courtyard-thmb.jpg - Put operation successful
+data\thumbnails\cuban-thmb.jpg - Put operation successful
+data\thumbnails\dance2.png - Put operation successful
+data\thumbnails\Devon015.png - Put operation successful
+data\thumbnails\domingo-thmb.jpg - Put operation successful
+data\thumbnails\domingo2-thmb.jpg - Put operation successful
+data\thumbnails\dragonfly.png - Put operation successful
+data\thumbnails\DSCF0072.png - Put operation successful
+data\thumbnails\duality.png - Put operation successful
+data\thumbnails\editedorangetrees2.png - Put operation successful
+data\thumbnails\eyeof.png - Put operation successful
+data\thumbnails\female-thmb.jpg - Put operation successful
+data\thumbnails\Franz_MarcBirds_(Vgel)_(1914).png - Put operation successful
+data\thumbnails\Franz_Marc_020.png - Put operation successful
+data\thumbnails\heart-thmb.jpg - Put operation successful
+data\thumbnails\hendrix.png - Put operation successful
+data\thumbnails\jarocha-thmb.jpg - Put operation successful
+data\thumbnails\john_martin_001.png - Put operation successful
+data\thumbnails\latestwork.png - Put operation successful
+data\thumbnails\makingstringpainting.png - Put operation successful
+data\thumbnails\Marcdeer_in_a_monastery_garden.png - Put operation successful
+data\thumbnails\marisol-thmb.jpg - Put operation successful
+data\thumbnails\mexicanfamily-thmb.jpg - Put operation successful
+data\thumbnails\mother-thmb.jpg - Put operation successful
+data\thumbnails\mucha2.png - Put operation successful
+data\thumbnails\mudwoman.png - Put operation successful
+data\thumbnails\pour-thmb.jpg - Put operation successful
+data\thumbnails\protector-thmb.jpg - Put operation successful
+data\thumbnails\reality-thmb.jpg - Put operation successful
+data\thumbnails\reincarnation-thmb.jpg - Put operation successful
+data\thumbnails\rgw_charles_wideweb__470x331,0.png - Put operation successful
+data\thumbnails\rockin7.png - Put operation successful
+data\thumbnails\seagullcropped.png - Put operation successful
+data\thumbnails\seawaterfixed.png - Put operation successful
+data\thumbnails\thunderbird.png - error occurred - An FTP error occurred - cannot put thunderbird.png.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+Connected to MichaelpaRKINSON.
+data\thumbnails\tiki.png - skipped
+data\thumbnails\TOWERBLOCK.png - Put operation successful
+data\thumbnails\tschorr_theworldwelivein.png - Put operation successful
+data\thumbnails\tumblr_kseikpjqML1qz5g75o1_r1_500.png - Put operation successful
+data\thumbnails\ulysses_31_232_1024.png - Put operation successful
+data\thumbnails\Unfinishedmelody.png - Put operation successful
+data\thumbnails\Water.png - Put operation successful
+data\thumbnails\wilfredolam.png - Put operation successful
+Operation timed out. Cancelling...
+Operation timed out. Cancelling...
+Connected to MichaelpaRKINSON.
+data\thumbnails\wookie-thmb.jpg - skipped
+data1\images\michaelparkinsonprotectorsofworlds.jpg - Put operation successful
+data1\images\mparkinson2012portraitstudy.jpg - Put operation successful
+data1\images\mparkinson_compassioninthefaceofadversity2009.jpg - Put operation successful
+data1\images\mparkinson_controllers.jpg - Put operation successful
+data1\images\mparkinson_fromtheheart.jpg - Put operation successful
+data1\images\mparkinson_rooftopview.jpg - Put operation successful
+data1\tooltips\michaelparkinsonprotectorsofworlds.jpg - Put operation successful
+data1\tooltips\mparkinson2012portraitstudy.jpg - Put operation successful
+data1\tooltips\mparkinson_compassioninthefaceofadversity2009.jpg - Put operation successful
+data1\tooltips\mparkinson_controllers.jpg - Put operation successful
+data1\tooltips\mparkinson_femalestudywithvision2010.jpg - Put operation successful
+data1\tooltips\mparkinson_fromtheheart.jpg - Put operation successful
+data1\tooltips\mparkinson_reincarnationbetrayalandanew_life.jpg - Put operation successful
+data1\tooltips\mparkinson_rooftopview.jpg - Put operation successful
+engine\css\lightbox.css - Put operation successful
+engine\images\borderBottomCenter.png - Put operation successful
+engine\images\borderBottomLeft.png - Put operation successful
+engine\images\borderBottomRight.png - Put operation successful
+engine\images\borderCorners.png - Put operation successful
+engine\images\borderMiddleLeft.png - Put operation successful
+engine\images\borderMiddleRight.png - Put operation successful
+engine\images\borderTopCenter.png - Put operation successful
+engine\images\borderTopLeft.png - Put operation successful
+engine\images\borderTopRight.png - Put operation successful
+engine\images\bullet.gif - Put operation successful
+engine\images\close.gif - Put operation successful
+engine\images\closelabel.gif - Put operation successful
+engine\images\close_button.png - Put operation successful
+engine\images\donate-button.gif - Put operation successful
+engine\images\download-icon.gif - Put operation successful
+engine\images\loading.gif - Put operation successful
+engine\images\next.png - Put operation successful
+engine\images\nextlabel.gif - Put operation successful
+engine\images\next_ie6.gif - Put operation successful
+engine\images\pause.gif - Put operation successful
+engine\images\prev.png - Put operation successful
+engine\images\prevlabel.gif - Put operation successful
+engine\images\prev_ie6.gif - Put operation successful
+engine\images\start.gif - Put operation successful
+engine\js\builder.js - Put operation successful
+engine\js\effects.js - Put operation successful
+engine\js\lightbox.js - Put operation successful
+engine\js\pngfix_vlb.js - Put operation successful
+engine\js\prototype.js - Put operation successful
+engine\js\scriptaculous.js - Put operation successful
+engine1\arrows.png - Put operation successful
+engine1\bg.png - Put operation successful
+engine1\bullet.png - Put operation successful
+engine1\jquery.js - Put operation successful
+engine1\script.js - Put operation successful
+engine1\style.css - Put operation successful
+engine1\triangle.png - Put operation successful
+engine1\wowslider.js - Put operation successful
+images\200px-Donnie_Darko_poster.jpg - Put operation successful
+images\backgroundgradient.png - Put operation successful
+images\carlos_castaneda.jpg - Put operation successful
+images\familycrest.png - Put operation successful
+images\ickecover.png - Put operation successful
+images\michael-parkinson-artist.jpg - Put operation successful
+images\myphoto.png - Put operation successful
+images\star.png - Put operation successful
+originaldesign\buttons\paintingbut.swf - Put operation successful
+originaldesign\buttons\sketchbut.swf - Put operation successful
+originaldesign\buttons\videobut.swf - Put operation successful
+originaldesign\data\images\'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.jpg - Put operation successful
+originaldesign\data\images\000_2743.jpg - Put operation successful
+originaldesign\data\images\01590038_der_wasserfall.jpg - Put operation successful
+originaldesign\data\images\227019_kandinsky8g.jpg - Put operation successful
+originaldesign\data\images\4Guy.jpg - Put operation successful
+originaldesign\data\images\800pxCaravaggio.emmaus.750pix.jpg - Put operation successful
+originaldesign\data\images\afficionadobypablopicasso.jpg - Put operation successful
+originaldesign\data\images\akiramotorcycle.jpg - Put operation successful
+originaldesign\data\images\Beck_modernguilt_wideweb_gammaorphans.jpg - Put operation successful
+originaldesign\data\images\dance2.jpg - Put operation successful
+originaldesign\data\images\Devon015.jpg - Put operation successful
+originaldesign\data\images\dragonfly.jpg - Put operation successful
+originaldesign\data\images\DSCF0072.jpg - Put operation successful
+originaldesign\data\images\duality.jpg - Put operation successful
+originaldesign\data\images\editedorangetrees2.jpg - Put operation successful
+originaldesign\data\images\eyeof.jpg - Put operation successful
+originaldesign\data\images\Franz_MarcBirds_(Vgel)_(1914).jpg - Put operation successful
+originaldesign\data\images\Franz_Marc_020.jpg - Put operation successful
+originaldesign\data\images\hendrix.jpg - Put operation successful
+originaldesign\data\images\john_martin_001.jpg - Put operation successful
+originaldesign\data\images\latestwork.png - Put operation successful
+originaldesign\data\images\makingstringpainting.jpg - Put operation successful
+originaldesign\data\images\Marcdeer_in_a_monastery_garden.jpg - Put operation successful
+originaldesign\data\images\mucha2.jpg - Put operation successful
+originaldesign\data\images\mudwoman.jpg - Put operation successful
+originaldesign\data\images\rgw_charles_wideweb__470x331,0.jpg - Put operation successful
+originaldesign\data\images\rockin7.jpg - Put operation successful
+originaldesign\data\images\seagullcropped.jpg - Put operation successful
+originaldesign\data\images\seawaterfixed.jpg - Put operation successful
+originaldesign\data\images\thunderbird.jpg - Put operation successful
+originaldesign\data\images\tiki.jpg - Put operation successful
+originaldesign\data\images\TOWERBLOCK.jpg - Put operation successful
+originaldesign\data\images\tschorr_theworldwelivein.jpg - Put operation successful
+originaldesign\data\images\tumblr_kseikpjqML1qz5g75o1_r1_500.jpg - Put operation successful
+originaldesign\data\images\ulysses_31_232_1024.jpg - Put operation successful
+originaldesign\data\images\Unfinishedmelody.jpg - Put operation successful
+originaldesign\data\images\Water.jpg - Put operation successful
+originaldesign\data\images\wilfredolam.jpg - Put operation successful
+originaldesign\data\thumbnails\'Unique_Forms_of_Continuity_in_Space',_1913_bronze_by_Umberto_Boccioni.png - Put operation successful
+originaldesign\data\thumbnails\000_2743.png - Put operation successful
+originaldesign\data\thumbnails\01590038_der_wasserfall.png - Put operation successful
+originaldesign\data\thumbnails\227019_kandinsky8g.png - Put operation successful
+originaldesign\data\thumbnails\4Guy.png - Put operation successful
+originaldesign\data\thumbnails\800pxCaravaggio.emmaus.750pix.png - Put operation successful
+originaldesign\data\thumbnails\afficionadobypablopicasso.png - Put operation successful
+originaldesign\data\thumbnails\akiramotorcycle.png - Put operation successful
+originaldesign\data\thumbnails\Beck_modernguilt_wideweb_gammaorphans.png - Put operation successful
+originaldesign\data\thumbnails\dance2.png - Put operation successful
+originaldesign\data\thumbnails\Devon015.png - Put operation successful
+originaldesign\data\thumbnails\dragonfly.png - Put operation successful
+originaldesign\data\thumbnails\DSCF0072.png - Put operation successful
+originaldesign\data\thumbnails\duality.png - Put operation successful
+originaldesign\data\thumbnails\editedorangetrees2.png - Put operation successful
+originaldesign\data\thumbnails\eyeof.png - Put operation successful
+originaldesign\data\thumbnails\Franz_MarcBirds_(Vgel)_(1914).png - Put operation successful
+originaldesign\data\thumbnails\Franz_Marc_020.png - Put operation successful
+originaldesign\data\thumbnails\hendrix.png - Put operation successful
+originaldesign\data\thumbnails\john_martin_001.png - Put operation successful
+originaldesign\data\thumbnails\latestwork.png - Put operation successful
+originaldesign\data\thumbnails\makingstringpainting.png - Put operation successful
+originaldesign\data\thumbnails\Marcdeer_in_a_monastery_garden.png - Put operation successful
+originaldesign\data\thumbnails\mucha2.png - Put operation successful
+originaldesign\data\thumbnails\mudwoman.png - Put operation successful
+originaldesign\data\thumbnails\rgw_charles_wideweb__470x331,0.png - Put operation successful
+originaldesign\data\thumbnails\rockin7.png - Put operation successful
+originaldesign\data\thumbnails\seagullcropped.png - error occurred - An FTP error occurred - cannot put seagullcropped.png.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+originaldesign\data\thumbnails\seawaterfixed.png - Put operation successful
+originaldesign\data\thumbnails\thunderbird.png - Put operation successful
+originaldesign\data\thumbnails\tiki.png - Put operation successful
+originaldesign\data\thumbnails\TOWERBLOCK.png - Put operation successful
+originaldesign\data\thumbnails\tschorr_theworldwelivein.png - Put operation successful
+originaldesign\data\thumbnails\tumblr_kseikpjqML1qz5g75o1_r1_500.png - Put operation successful
+originaldesign\data\thumbnails\ulysses_31_232_1024.png - Put operation successful
+originaldesign\data\thumbnails\Unfinishedmelody.png - Put operation successful
+originaldesign\data\thumbnails\Water.png - Put operation successful
+originaldesign\data\thumbnails\wilfredolam.png - Put operation successful
+originaldesign\gallery\AC_RunActiveContent.js - Put operation successful
+originaldesign\gallery\artwork.php - Put operation successful
+originaldesign\gallery\as\myFunctions.as - Put operation successful
+Connected to MichaelpaRKINSON.
+originaldesign\gallery\backgrounds\background.fla - skipped
+originaldesign\gallery\backgrounds\background.swf - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\Fuse-Kit-License.html - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\Fuse.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\FuseFMP.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\FuseItem.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\FuseKitCommon.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\PennerEasing.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\Shortcuts.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\ZigoEngine.as - Put operation successful
+originaldesign\gallery\com\mosesSupposes\fuse\ZManager.as - Put operation successful
+originaldesign\gallery\fonts\04B_03__.TTF - Put operation successful
+originaldesign\gallery\fonts\FRAMDCN.TTF - Put operation successful
+originaldesign\gallery\fonts\HelveticaCdBlk.ttf - Put operation successful
+originaldesign\gallery\gallery.php - Put operation successful
+originaldesign\gallery\main.fla - Put operation successful
+originaldesign\gallery\main.swf - Put operation successful
+originaldesign\gallery\manual.doc - Put operation successful
+originaldesign\gallery\photoGallery\img1.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img10.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img11.jpg - error occurred - An FTP error occurred - cannot put img11.jpg.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+originaldesign\gallery\photoGallery\img12.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img13.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img14.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img15.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img16.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img17.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img18.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img19.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img2.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img20.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img21.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img22.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img23.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img24.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img25.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img26.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img27.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img28.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img29.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img3.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img30.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img31.jpg - Put operation successful
+originaldesign\gallery\photoGallery\img4.jpg - error occurred - An FTP error occurred - cannot put img4.jpg.  Access denied.  The file may not exist, or there could be a permission problem.   Make sure you have proper authorization on the server and the server is properly configured.
+/public_html/gallery/ - error occurred - Unable to create remote folder /public_html/gallery/.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\gallery\photoGallery.xml - user cancelled
+/public_html/images - error occurred - Unable to create remote folder /public_html/images.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+/public_html/js - error occurred - Unable to create remote folder /public_html/js.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+/public_html/painting - error occurred - Unable to create remote folder /public_html/painting.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+/public_html/Scripts - error occurred - Unable to create remote folder /public_html/Scripts.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+/public_html/sketches - error occurred - Unable to create remote folder /public_html/sketches.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+/public_html/slideshow - error occurred - Unable to create remote folder /public_html/slideshow.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\AC_RunActiveContent.js - error occurred - An FTP error occurred - cannot put AC_RunActiveContent.js.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\ArtistSite.zip - error occurred - An FTP error occurred - cannot put ArtistSite.zip.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\artwork.php - error occurred - An FTP error occurred - cannot put artwork.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\contact.html - error occurred - An FTP error occurred - cannot put contact.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\contact.php - error occurred - An FTP error occurred - cannot put contact.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\controls.php - error occurred - An FTP error occurred - cannot put controls.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\frontpagepoem.xml - error occurred - An FTP error occurred - cannot put frontpagepoem.xml.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\header.php - error occurred - An FTP error occurred - cannot put header.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\index.html - error occurred - An FTP error occurred - cannot put index.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\index.php - error occurred - An FTP error occurred - cannot put index.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\influences.html - error occurred - An FTP error occurred - cannot put influences.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\influences.php - error occurred - An FTP error occurred - cannot put influences.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\influences33.html - error occurred - An FTP error occurred - cannot put influences33.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\links.html - error occurred - An FTP error occurred - cannot put links.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\links.php - error occurred - An FTP error occurred - cannot put links.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\links2.html - error occurred - An FTP error occurred - cannot put links2.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\painting.php - error occurred - An FTP error occurred - cannot put painting.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\painting1move.swf - error occurred - An FTP error occurred - cannot put painting1move.swf.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\paintinglink.fla - error occurred - An FTP error occurred - cannot put paintinglink.fla.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\paintinglink.swf - error occurred - An FTP error occurred - cannot put paintinglink.swf.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\saatchimage.swf - error occurred - An FTP error occurred - cannot put saatchimage.swf.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\styles.css - error occurred - An FTP error occurred - cannot put styles.css.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\thoughts.html - error occurred - An FTP error occurred - cannot put thoughts.html.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\thoughts.php - error occurred - An FTP error occurred - cannot put thoughts.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\tickertext.swf - error occurred - An FTP error occurred - cannot put tickertext.swf.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+originaldesign\who.php - error occurred - An FTP error occurred - cannot put who.php.  Dreamweaver could not connect to the server. This may be due to one or more of the following reasons:  	- The network cable is unplugged or the network is down. Please verify that the network cable is connected and that the network is up. 	- The FTP server is down. Please verify that you can connect to the FTP server using another FTP program. 	- The FTP host name is incorrect. Please verify that the host name is correct in the Site definition dialog box. 	- The server uses SFTP and the 'Use Secure FTP' checkbox in the Site definition dialog box isn't checked. 	- The server uses FTP and the 'Use Secure FTP' checkbox in the Site definition dialog box is checked. 	- Accessing the server requires firewall settings that aren't properly set. Please verify that the firewall settings in the Site category of the Preferences dialog box are properly set, and that the Use Firewall option in the Site definition dialog box is selected.  	- It is possible your FTP may be using a non-standard FTP port (21). If you need to specify a non-standard port, enter the port number after the host name separated by a colon ":"
+
+File activity incomplete. 39 file(s) or folder(s) were not completed.
+Files updated: 298
+Files skipped: 4
+
+Files with errors: 39
+data\images\dragonfly.jpg
+data\images\seagullcropped.jpg
+data\thumbnails\thunderbird.png
+originaldesign\data\thumbnails\seagullcropped.png
+originaldesign\gallery\photoGallery\img11.jpg
+originaldesign\gallery\photoGallery\img4.jpg
+/public_html/gallery/
+/public_html/images
+/public_html/js
+/public_html/painting
+/public_html/Scripts
+/public_html/sketches
+/public_html/slideshow
+originaldesign\AC_RunActiveContent.js
+originaldesign\ArtistSite.zip
+originaldesign\artwork.php
+originaldesign\contact.html
+originaldesign\contact.php
+originaldesign\controls.php
+originaldesign\frontpagepoem.xml
+originaldesign\header.php
+originaldesign\index.html
+originaldesign\index.php
+originaldesign\influences.html
+originaldesign\influences.php
+originaldesign\influences33.html
+originaldesign\links.html
+originaldesign\links.php
+originaldesign\links2.html
+originaldesign\painting.php
+originaldesign\painting1move.swf
+originaldesign\paintinglink.fla
+originaldesign\paintinglink.swf
+originaldesign\saatchimage.swf
+originaldesign\styles.css
+originaldesign\thoughts.html
+originaldesign\thoughts.php
+originaldesign\tickertext.swf
+originaldesign\who.php
+
+Finished: 21/02/2013 06:48 p.m.
