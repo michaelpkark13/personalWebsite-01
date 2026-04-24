@@ -1,3 +1,7 @@
 sister-divine/
 old/
 chloe/
+.DS_Store
+*.log
+.vscode/
+.idea/
